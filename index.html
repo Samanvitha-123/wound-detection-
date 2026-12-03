@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Wound Vision - AI Wound Monitoring</title>
+    <meta name="description" content="AI-powered wound healing monitoring and tracking application for smartphones" />
+    <meta name="author" content="Wound Vision" />
+    <meta name="keywords" content="wound monitoring, AI healthcare, wound healing, mobile app, chronic wound care, infection detection" />
+
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Wound Vision" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    
+    <!-- PWA Links -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/favicon.ico" />
+
+    <meta property="og:title" content="Wound Vision - AI Wound Monitoring App" />
+    <meta property="og:description" content="Track wound healing progress with AI-powered smartphone monitoring. Early detection and objective analysis." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@lovable_dev" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <!-- Mobile optimizations -->
+    <style>
+      /* Prevent zoom on inputs (iOS) */
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+      
+      /* Prevent pull-to-refresh and overscroll */
+      body {
+        overscroll-behavior-y: contain;
+        -webkit-overflow-scrolling: touch;
+        touch-action: manipulation;
+      }
+      
+      /* App-like styling */
+      * {
+        -webkit-tap-highlight-color: transparent;
+        -webkit-touch-callout: none;
+      }
+      
+      /* Allow text selection on inputs */
+      input, textarea {
+        -webkit-user-select: text;
+        user-select: text;
+      }
+      
+      /* Smooth scrolling */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
